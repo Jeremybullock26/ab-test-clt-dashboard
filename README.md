@@ -86,6 +86,9 @@ That tail is the subject of the project.
 
 ## Run it
 
+Tests run on every push via GitHub Actions (`.github/workflows/tests.yml`).
+
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
