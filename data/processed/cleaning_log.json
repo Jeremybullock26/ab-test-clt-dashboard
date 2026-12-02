@@ -1,0 +1,12 @@
+{
+  "raw_rows": 1067371,
+  "dropped_exact_duplicates": 34335,
+  "dropped_missing_customer_id": 235151,
+  "dropped_non_product_codes": 3660,
+  "dropped_nonpositive_price": 60,
+  "dropped_inconsistent_sign": 0,
+  "clean_rows": 794165,
+  "customers_before_filter": 5875,
+  "dropped_customers_nonpositive_net": 43,
+  "customers": 5832
+}
