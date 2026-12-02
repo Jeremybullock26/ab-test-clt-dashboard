@@ -21,4 +21,4 @@ def test_app_runs(metric, cap, n):
         at.sidebar.selectbox[0].set_value(cap).run()
     at.sidebar.select_slider[0].set_value(n).run()
     assert not at.exception, at.exception
-    assert len(at.metric) == 4
+    assert any('class="kpis"' in md.value for md in at.markdown)
